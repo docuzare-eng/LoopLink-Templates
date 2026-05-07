@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0",
+  "id": "content-calendar",
+  "name": {"default": "内容日历", "zh": "内容日历", "en": "Content Calendar"},
+  "description": {
+    "default": "内容运营日历模板，含发布日期、平台、状态和标题字段",
+    "zh": "内容运营日历模板，含发布日期、平台、状态和标题字段",
+    "en": "Content operations calendar with publish date, platform, status, and title"
+  },
+  "category": "Business",
+  "author": {"name": "docuzare-eng"},
+  "screenshots": [
+    {"url": "https://cdn.jsdelivr.net/gh/docuzare-eng/LoopLink-Templates@v1/screenshots/content-calendar-1.png", "alt": "Content Calendar preview"}
+  ],
+  "body": {
+    "blocks": [
+      {"type": "heading_1", "rich_text": [{"plain_text": "内容日历 · 2026 年", "text": {"content": "内容日历 · 2026 年"}}]},
+      {"type": "paragraph", "rich_text": [{"plain_text": "记录每篇内容的发布计划、平台和状态。", "text": {"content": "记录每篇内容的发布计划、平台和状态。"}}]},
+      {"type": "divider", "divider": {}},
+      {"type": "heading_2", "rich_text": [{"plain_text": "本月计划", "text": {"content": "本月计划"}}]},
+      {"type": "bulleted_list_item", "rich_text": [{"plain_text": "📅 MM-DD | 平台 | 标题草稿 | 🟡 待发", "text": {"content": "📅 MM-DD | 平台 | 标题草稿 | 🟡 待发"}}]},
+      {"type": "bulleted_list_item", "rich_text": [{"plain_text": "📅 MM-DD | 平台 | 标题草稿 | 🟡 待发", "text": {"content": "📅 MM-DD | 平台 | 标题草稿 | 🟡 待发"}}]},
+      {"type": "heading_2", "rich_text": [{"plain_text": "选题储备", "text": {"content": "选题储备"}}]},
+      {"type": "bulleted_list_item", "rich_text": [{"plain_text": "选题 1", "text": {"content": "选题 1"}}]},
+      {"type": "bulleted_list_item", "rich_text": [{"plain_text": "选题 2", "text": {"content": "选题 2"}}]}
+    ],
+    "depth": 1
+  },
+  "metadata": {"tags": ["content", "calendar", "social-media", "operations"]}
+}

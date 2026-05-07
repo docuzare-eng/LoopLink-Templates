@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0",
+  "updated_at": "2026-05-07",
+  "templates": [
+    {"id": "about-me",         "name": {"default": "About Me",         "zh": "关于我",       "en": "About Me"},         "category": "Component", "updated_at": "2026-05-07", "downloads": 0},
+    {"id": "weekly-report",    "name": {"default": "周报",              "zh": "周报",         "en": "Weekly Report"},    "category": "Text",      "updated_at": "2026-05-07", "downloads": 0},
+    {"id": "product-launch",   "name": {"default": "Product Launch",   "zh": "产品发布页",   "en": "Product Launch"},   "category": "Component", "updated_at": "2026-05-07", "downloads": 0},
+    {"id": "content-calendar", "name": {"default": "内容日历",          "zh": "内容日历",     "en": "Content Calendar"}, "category": "Business",  "updated_at": "2026-05-07", "downloads": 0},
+    {"id": "meeting-notes",    "name": {"default": "Meeting Notes",    "zh": "会议记录",     "en": "Meeting Notes"},    "category": "Text",      "updated_at": "2026-05-07", "downloads": 0},
+    {"id": "reading-log",      "name": {"default": "读书记录",          "zh": "读书记录",     "en": "Reading Log"},      "category": "Text",      "updated_at": "2026-05-07", "downloads": 0},
+    {"id": "project-tracker",  "name": {"default": "Project Tracker",  "zh": "项目看板",     "en": "Project Tracker"},  "category": "Business",  "updated_at": "2026-05-07", "downloads": 0},
+    {"id": "brand-kit",        "name": {"default": "Brand Kit",        "zh": "品牌素材库",   "en": "Brand Kit"},        "category": "Image",     "updated_at": "2026-05-07", "downloads": 0},
+    {"id": "link-in-bio",      "name": {"default": "Link in Bio",      "zh": "简介链接页",   "en": "Link in Bio"},      "category": "Component", "updated_at": "2026-05-07", "downloads": 0},
+    {"id": "changelog",        "name": {"default": "Changelog",        "zh": "更新日志",     "en": "Changelog"},        "category": "Text",      "updated_at": "2026-05-07", "downloads": 0}
+  ]
+}

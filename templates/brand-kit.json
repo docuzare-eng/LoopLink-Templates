@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0",
+  "id": "brand-kit",
+  "name": {"default": "Brand Kit", "zh": "品牌素材库", "en": "Brand Kit"},
+  "description": {
+    "default": "品牌视觉规范模板，含 Logo 使用规则、色板、字体和语调",
+    "zh": "品牌视觉规范模板，含 Logo 使用规则、色板、字体和语调",
+    "en": "Brand visual guidelines with logo usage, color palette, fonts, and tone"
+  },
+  "category": "Image",
+  "author": {"name": "docuzare-eng"},
+  "screenshots": [
+    {"url": "https://cdn.jsdelivr.net/gh/docuzare-eng/LoopLink-Templates@v1/screenshots/brand-kit-1.png", "alt": "Brand Kit preview"}
+  ],
+  "body": {
+    "blocks": [
+      {"type": "heading_1", "rich_text": [{"plain_text": "品牌名称 Brand Kit", "text": {"content": "品牌名称 Brand Kit"}}]},
+      {"type": "divider", "divider": {}},
+      {"type": "heading_2", "rich_text": [{"plain_text": "Logo 使用规范", "text": {"content": "Logo 使用规范"}}]},
+      {"type": "paragraph", "rich_text": [{"plain_text": "主 Logo、单色版、最小尺寸 32px，禁止拉伸变形。", "text": {"content": "主 Logo、单色版、最小尺寸 32px，禁止拉伸变形。"}}]},
+      {"type": "heading_2", "rich_text": [{"plain_text": "色板", "text": {"content": "色板"}}]},
+      {"type": "bulleted_list_item", "rich_text": [{"plain_text": "主色：#XXXXXX", "text": {"content": "主色：#XXXXXX"}}]},
+      {"type": "bulleted_list_item", "rich_text": [{"plain_text": "辅色：#XXXXXX", "text": {"content": "辅色：#XXXXXX"}}]},
+      {"type": "bulleted_list_item", "rich_text": [{"plain_text": "背景色：#XXXXXX", "text": {"content": "背景色：#XXXXXX"}}]},
+      {"type": "heading_2", "rich_text": [{"plain_text": "字体", "text": {"content": "字体"}}]},
+      {"type": "bulleted_list_item", "rich_text": [{"plain_text": "标题：字体名称，Bold", "text": {"content": "标题：字体名称，Bold"}}]},
+      {"type": "bulleted_list_item", "rich_text": [{"plain_text": "正文：字体名称，Regular", "text": {"content": "正文：字体名称，Regular"}}]},
+      {"type": "heading_2", "rich_text": [{"plain_text": "品牌语调", "text": {"content": "品牌语调"}}]},
+      {"type": "paragraph", "rich_text": [{"plain_text": "专业、简洁、有温度。避免行话，使用用户能理解的语言。", "text": {"content": "专业、简洁、有温度。避免行话，使用用户能理解的语言。"}}]}
+    ],
+    "depth": 1
+  },
+  "metadata": {"tags": ["brand", "design", "guidelines", "visual"]}
+}

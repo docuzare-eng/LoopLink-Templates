@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0",
+  "id": "link-in-bio",
+  "name": {"default": "Link in Bio", "zh": "简介链接页", "en": "Link in Bio"},
+  "description": {
+    "default": "社交媒体简介链接聚合页，一页汇总所有重要链接",
+    "zh": "社交媒体简介链接聚合页，一页汇总所有重要链接",
+    "en": "Social media bio link aggregator — all your important links in one page"
+  },
+  "category": "Component",
+  "author": {"name": "docuzare-eng"},
+  "screenshots": [
+    {"url": "https://cdn.jsdelivr.net/gh/docuzare-eng/LoopLink-Templates@v1/screenshots/link-in-bio-1.png", "alt": "Link in Bio preview"}
+  ],
+  "body": {
+    "blocks": [
+      {"type": "heading_1", "rich_text": [{"plain_text": "你的名字 · Links", "text": {"content": "你的名字 · Links"}}]},
+      {"type": "paragraph", "rich_text": [{"plain_text": "一句话介绍 | 职业 | 城市", "text": {"content": "一句话介绍 | 职业 | 城市"}}]},
+      {"type": "divider", "divider": {}},
+      {"type": "heading_2", "rich_text": [{"plain_text": "最新内容", "text": {"content": "最新内容"}}]},
+      {"type": "bulleted_list_item", "rich_text": [{"plain_text": "🔗 最新文章/视频标题", "text": {"content": "🔗 最新文章/视频标题"}}]},
+      {"type": "heading_2", "rich_text": [{"plain_text": "找到我", "text": {"content": "找到我"}}]},
+      {"type": "bulleted_list_item", "rich_text": [{"plain_text": "🐦 Twitter/X", "text": {"content": "🐦 Twitter/X"}}]},
+      {"type": "bulleted_list_item", "rich_text": [{"plain_text": "📺 YouTube", "text": {"content": "📺 YouTube"}}]},
+      {"type": "bulleted_list_item", "rich_text": [{"plain_text": "📝 Newsletter", "text": {"content": "📝 Newsletter"}}]},
+      {"type": "bulleted_list_item", "rich_text": [{"plain_text": "🌐 个人网站", "text": {"content": "🌐 个人网站"}}]},
+      {"type": "heading_2", "rich_text": [{"plain_text": "合作咨询", "text": {"content": "合作咨询"}}]},
+      {"type": "paragraph", "rich_text": [{"plain_text": "📩 your@email.com", "text": {"content": "📩 your@email.com"}}]}
+    ],
+    "depth": 1
+  },
+  "metadata": {"tags": ["bio", "links", "social-media", "profile"]}
+}

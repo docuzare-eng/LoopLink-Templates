@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0",
+  "id": "changelog",
+  "name": {"default": "Changelog", "zh": "更新日志", "en": "Changelog"},
+  "description": {
+    "default": "产品/项目更新日志模板，语义化版本号 + 分类变更记录",
+    "zh": "产品/项目更新日志模板，语义化版本号 + 分类变更记录",
+    "en": "Product changelog with semantic versioning and categorized change entries"
+  },
+  "category": "Text",
+  "author": {"name": "docuzare-eng"},
+  "screenshots": [
+    {"url": "https://cdn.jsdelivr.net/gh/docuzare-eng/LoopLink-Templates@v1/screenshots/changelog-1.png", "alt": "Changelog preview"}
+  ],
+  "body": {
+    "blocks": [
+      {"type": "heading_1", "rich_text": [{"plain_text": "Changelog", "text": {"content": "Changelog"}}]},
+      {"type": "paragraph", "rich_text": [{"plain_text": "所有重要变更按版本号倒序记录。格式遵循 Keep a Changelog。", "text": {"content": "所有重要变更按版本号倒序记录。格式遵循 Keep a Changelog。"}}]},
+      {"type": "divider", "divider": {}},
+      {"type": "heading_2", "rich_text": [{"plain_text": "v1.1.0 · 2026-MM-DD", "text": {"content": "v1.1.0 · 2026-MM-DD"}}]},
+      {"type": "heading_3", "rich_text": [{"plain_text": "新增", "text": {"content": "新增"}}]},
+      {"type": "bulleted_list_item", "rich_text": [{"plain_text": "功能 A", "text": {"content": "功能 A"}}]},
+      {"type": "heading_3", "rich_text": [{"plain_text": "修复", "text": {"content": "修复"}}]},
+      {"type": "bulleted_list_item", "rich_text": [{"plain_text": "修复了 Bug X", "text": {"content": "修复了 Bug X"}}]},
+      {"type": "divider", "divider": {}},
+      {"type": "heading_2", "rich_text": [{"plain_text": "v1.0.0 · 2026-MM-DD", "text": {"content": "v1.0.0 · 2026-MM-DD"}}]},
+      {"type": "heading_3", "rich_text": [{"plain_text": "新增", "text": {"content": "新增"}}]},
+      {"type": "bulleted_list_item", "rich_text": [{"plain_text": "首次发布", "text": {"content": "首次发布"}}]}
+    ],
+    "depth": 1
+  },
+  "metadata": {"tags": ["changelog", "versioning", "product", "docs"]}
+}

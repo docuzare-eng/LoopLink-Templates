@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0",
+  "id": "project-tracker",
+  "name": {"default": "Project Tracker", "zh": "项目看板", "en": "Project Tracker"},
+  "description": {
+    "default": "项目进度追踪模板，含目标、里程碑、任务清单和风险",
+    "zh": "项目进度追踪模板，含目标、里程碑、任务清单和风险",
+    "en": "Project progress tracker with goals, milestones, tasks, and risks"
+  },
+  "category": "Business",
+  "author": {"name": "docuzare-eng"},
+  "screenshots": [
+    {"url": "https://cdn.jsdelivr.net/gh/docuzare-eng/LoopLink-Templates@v1/screenshots/project-tracker-1.png", "alt": "Project Tracker preview"}
+  ],
+  "body": {
+    "blocks": [
+      {"type": "heading_1", "rich_text": [{"plain_text": "项目名称", "text": {"content": "项目名称"}}]},
+      {"type": "paragraph", "rich_text": [{"plain_text": "📅 开始：2026-MM-DD　🏁 截止：2026-MM-DD　👤 负责人：", "text": {"content": "📅 开始：2026-MM-DD　🏁 截止：2026-MM-DD　👤 负责人："}}]},
+      {"type": "divider", "divider": {}},
+      {"type": "heading_2", "rich_text": [{"plain_text": "项目目标", "text": {"content": "项目目标"}}]},
+      {"type": "paragraph", "rich_text": [{"plain_text": "完成 [交付物]，实现 [业务目标]。", "text": {"content": "完成 [交付物]，实现 [业务目标]。"}}]},
+      {"type": "heading_2", "rich_text": [{"plain_text": "里程碑", "text": {"content": "里程碑"}}]},
+      {"type": "bulleted_list_item", "rich_text": [{"plain_text": "M1 · MM-DD：XXX", "text": {"content": "M1 · MM-DD：XXX"}}]},
+      {"type": "bulleted_list_item", "rich_text": [{"plain_text": "M2 · MM-DD：XXX", "text": {"content": "M2 · MM-DD：XXX"}}]},
+      {"type": "heading_2", "rich_text": [{"plain_text": "任务清单", "text": {"content": "任务清单"}}]},
+      {"type": "to_do", "to_do": {"checked": false}, "rich_text": [{"plain_text": "任务 1", "text": {"content": "任务 1"}}]},
+      {"type": "to_do", "to_do": {"checked": false}, "rich_text": [{"plain_text": "任务 2", "text": {"content": "任务 2"}}]},
+      {"type": "heading_2", "rich_text": [{"plain_text": "风险登记", "text": {"content": "风险登记"}}]},
+      {"type": "bulleted_list_item", "rich_text": [{"plain_text": "风险 1 → 应对方案", "text": {"content": "风险 1 → 应对方案"}}]}
+    ],
+    "depth": 1
+  },
+  "metadata": {"tags": ["project", "tracker", "milestone", "management"]}
+}
